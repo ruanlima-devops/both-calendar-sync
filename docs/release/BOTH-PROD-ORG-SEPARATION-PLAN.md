@@ -21,13 +21,14 @@ Same account can see Both Production in Transfer UI → membership in target con
 
 | Gate | Value |
 |------|-------|
-| SUPABASE_STAGE_ORG | **VERIFIED** (`otaqdspnjsewiymnqbmr` Free) |
+| SUPABASE_STAGE_ORG | **VERIFIED** (`otaqdspnjsewiymnqbmr` Free) — STAGE only after transfer |
 | SUPABASE_PROD_PROJECT | **VERIFIED** (`djxulqyuafhihmuyzvvk` nano sa-east-1) |
-| SUPABASE_TARGET_ORG | **CREATED** (`ufxaefwnhwzxafvajsfg` Free, empty) |
-| SUPABASE_PROD_TRANSFER_EXECUTED | **NO** |
+| SUPABASE_TARGET_ORG | **CREATED** (`ufxaefwnhwzxafvajsfg` Free) — now hosts PROD |
+| SUPABASE_PROD_TRANSFER_EXECUTED | **YES** (2026-11-30 Free→Free; see `BOTH-PROD-ORGANIZATION-TRANSFER-EXECUTION.md`) |
 | SUPABASE_PRO_UPGRADE_EXECUTED | **NO** |
 | SUPABASE_CUSTOM_DOMAIN_ACTIVE | **NO** |
 | NEW_COST_INCURRED | **NO** |
+| SCENARIO_C_ORGANIZATION_ISOLATION | **PASS** |
 
 ---
 
@@ -45,9 +46,8 @@ Opened **Transfer project Both PROD** → selected target **Both Production**.
 | Overdue invoices | Not raised |
 | Free project limit | Not raised (owner already in source; Free→Free skip applies for shared members) |
 
-**SUPABASE_PROD_TRANSFER_ELIGIBLE = PARTIAL**  
-Unblocked only after GitHub disconnect on PROD (and re-check Dashboard).  
-**Do not disconnect in this sprint** without a separately authorized change window (STAGE also shows GitHub link; disconnect PROD only).
+**SUPABASE_PROD_TRANSFER_ELIGIBLE = PASS** (post GitHub disconnect; transfer executed 2026-11-30).  
+Evidence: `docs/release/BOTH-PROD-ORGANIZATION-TRANSFER-EXECUTION.md`.
 
 ---
 

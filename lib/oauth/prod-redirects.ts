@@ -7,9 +7,9 @@
 export const PROD_SUPABASE_REF = 'djxulqyuafhihmuyzvvk' as const;
 export const PROD_SUPABASE_HOST = `https://${PROD_SUPABASE_REF}.supabase.co` as const;
 
-/** Current Free org hosting STAGE+PROD until transfer. */
+/** Free org hosting STAGE after Scenario C isolation. */
 export const STAGE_SUPABASE_ORG = 'otaqdspnjsewiymnqbmr' as const;
-/** Target Free org for Scenario C PROD (created; transfer not executed). */
+/** Free org hosting PROD after 2026-11-30 transfer (Pro upgrade still pending PO). */
 export const PROD_TARGET_SUPABASE_ORG = 'ufxaefwnhwzxafvajsfg' as const;
 
 /** Proposed branded Auth/API host — inactive until Custom Domain + DNS approved. */
